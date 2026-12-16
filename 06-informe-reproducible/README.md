@@ -14,3 +14,13 @@ que se descargan con `uv run python datos/descargar.py`.
 
 El proyecto del curso (el informe de ventas) no está en esta carpeta: es un reto
 evaluable y se trabaja en el campus.
+
+Además de las lecciones, esta carpeta tiene tres extras:
+
+- [`chuleta.md`](chuleta.md): NumPy y pandas, en tabla.
+- [`practicas/`](practicas/): dos prácticas nuevas para rellenar, con su solución
+  en `practicas/soluciones/`. El detalle está en
+  [`practicas/README.md`](practicas/README.md).
+- [`plantillas/`](plantillas/): el esqueleto de un informe reproducible, en
+  [`plantillas/informe_semana.py`](plantillas/informe_semana.py), listo para
+  copiar a tu proyecto.

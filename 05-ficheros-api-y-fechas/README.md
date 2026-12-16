@@ -20,3 +20,12 @@ lado del cuaderno.
 
 Los ficheros que generan los cuadernos (`importes.csv`, `pedidos_web.json`,
 `tasas_gbp.json`, la carpeta `informes`) no se suben: se crean al ejecutarlos.
+
+Además de las lecciones, esta carpeta tiene dos extras:
+
+- [`practicas/`](practicas/): tres prácticas nuevas para rellenar, con su solución
+  en `practicas/soluciones/`. El detalle está en
+  [`practicas/README.md`](practicas/README.md).
+- [`plantillas/`](plantillas/): utilidades de lectura de CSV, JSON y fechas, en
+  [`plantillas/leer_datos.py`](plantillas/leer_datos.py), para copiar a tu
+  proyecto.

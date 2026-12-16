@@ -20,3 +20,11 @@ uv run python datos/descargar.py
 
 Los cuatro cuadernos se ejecutan de principio a fin. En `04-leer-errores` los
 errores se capturan con `try` y `except` para que el cuaderno no se pare.
+
+Además de las lecciones, esta carpeta tiene dos extras:
+
+- [`chuleta.md`](chuleta.md): los métodos de texto, los formatos de la f-string y
+  las condiciones, en tabla.
+- [`practicas/`](practicas/): dos prácticas nuevas para rellenar, con su solución
+  en `practicas/soluciones/`. El detalle está en
+  [`practicas/README.md`](practicas/README.md).

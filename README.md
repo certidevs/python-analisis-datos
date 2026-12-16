@@ -41,6 +41,21 @@ Cada lección es una carpeta `NN-nombre` con su `README.md` y el código de la
 lección. Cada `README` dice qué hay y cómo se ejecuta; la explicación del tema
 está en la lección del curso.
 
+### Extras para practicar
+
+Cada módulo termina con su carpeta `practicas/`: prácticas nuevas, distintas de
+las de la lección, con el enunciado al principio y las comprobaciones al final que
+fallan hasta que las resuelves. Su solución está en `soluciones/`.
+
+| Módulo | Prácticas | Además |
+|---|---|---|
+| 1. Tu primer análisis | [`practicas/`](01-tu-primer-analisis/practicas/) | [`chuleta.md`](01-tu-primer-analisis/chuleta.md) de pandas |
+| 2. Valores, texto y decisiones | [`practicas/`](02-valores-texto-y-decisiones/practicas/) | [`chuleta.md`](02-valores-texto-y-decisiones/chuleta.md) de texto y condiciones |
+| 3. Colecciones y bucles | [`practicas/`](03-colecciones-y-bucles/practicas/) | [`chuleta.md`](03-colecciones-y-bucles/chuleta.md) de colecciones |
+| 4. Funciones | [`practicas/`](04-funciones/practicas/) | [`chuleta.md`](04-funciones/chuleta.md) de funciones y errores |
+| 5. Ficheros, API y fechas | [`practicas/`](05-ficheros-api-y-fechas/practicas/) | [`plantillas/leer_datos.py`](05-ficheros-api-y-fechas/plantillas/leer_datos.py) |
+| 6. El informe reproducible | [`practicas/`](06-informe-reproducible/practicas/) | [`chuleta.md`](06-informe-reproducible/chuleta.md) de NumPy y pandas, y [`plantillas/informe_semana.py`](06-informe-reproducible/plantillas/informe_semana.py) |
+
 ### Módulo 1. Tu primer análisis
 
 | Lección | Carpeta | Qué lleva |

@@ -17,3 +17,11 @@ misma cifra que calculó pandas en el módulo 1.
 
 En la carpeta de las comprensiones hay una práctica nueva, `practica.py`, para
 rellenar y su solución en `soluciones/`.
+
+Además de las lecciones, esta carpeta tiene dos extras:
+
+- [`chuleta.md`](chuleta.md): las cuatro colecciones, sus órdenes y cuándo usar
+  cada una.
+- [`practicas/`](practicas/): dos prácticas nuevas del módulo, con su solución en
+  `practicas/soluciones/`. El detalle está en
+  [`practicas/README.md`](practicas/README.md).

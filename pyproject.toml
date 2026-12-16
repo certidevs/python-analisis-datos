@@ -17,4 +17,5 @@ comprobacion = [
 ]
 
 [tool.uv]
-# El repositorio no se instala como paquete: cada carpeta de lección se ejecuta tal cual.package = false
+# El repositorio no se instala como paquete: cada carpeta de lección se ejecuta tal cual.
+package = false

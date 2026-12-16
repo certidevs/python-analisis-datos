@@ -19,3 +19,10 @@ uv run python datos/descargar.py
 
 Los cuadernos de este módulo se leen y se ejecutan de arriba abajo. La
 explicación de cada paso está en la lección del curso.
+
+Además de las lecciones, esta carpeta tiene dos extras:
+
+- [`chuleta.md`](chuleta.md): las órdenes de pandas del módulo, en tabla.
+- [`practicas/`](practicas/): dos análisis nuevos para rellenar, con su solución
+  en `practicas/soluciones/`. El detalle está en
+  [`practicas/README.md`](practicas/README.md).

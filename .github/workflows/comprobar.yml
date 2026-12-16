@@ -24,8 +24,12 @@ jobs:
         run: |
           while IFS= read -r script; do
             # Las prácticas se rellenan a mano: se comprueba que compilan y se
-            # ejecuta su solución, en soluciones/.
-            case "$script" in */practica.py) uv run python -m py_compile "$script"; continue ;; esac
+            # ejecuta su solución, que está en soluciones/.
+            case "$script" in */practica.py | */practicas/practica_*.py)
+              uv run python -m py_compile "$script"
+              continue
+              ;;
+            esac
             echo "::group::$script"
             uv run python "$script"
             echo "::endgroup::"

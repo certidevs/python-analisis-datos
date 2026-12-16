@@ -5,11 +5,12 @@ python-latest.txt
 # Datos descargados: no se suben, se bajan con datos/descargar.py
 datos/*.zip
 
-# Ficheros que generan los cuadernos y los scripts
+# Ficheros que generan los cuadernos, los scripts y las prácticas
 datos/*.png
 *.csv
 tasas_gbp.json
 pedidos_web.json
+opiniones_por_canal.json
 informes/
 
 # Python
